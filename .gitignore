@@ -1,0 +1,18 @@
+# Variáveis de ambiente locais
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual do Python
+.venv/
+
+# Cache e artefatos gerados pelo Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Configuração local da AWS
+/.aws/
